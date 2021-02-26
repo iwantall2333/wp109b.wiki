@@ -1,4 +1,3 @@
-Welcome to the wp109b wiki!
 <!DOCTYPE html>
 <html>
 	<head>
@@ -7,9 +6,9 @@ Welcome to the wp109b wiki!
 <body>
 
   <h1>This is a Heading</h1>
-  <h1>This is a Heading</h1>
-  <h2>This is a Heading</h2>
-  <h3>This is a Heading</h3>
+  <h1>h1</h1>
+  <h2>h2</h2>
+  <h3>h3</h3>
   <h1>This is a Heading</h1>
   <p>This is a paragraph.</p>
 
