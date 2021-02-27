@@ -26,7 +26,7 @@
 </html>
 
 ## markdown
-* [維基百科範例](https://zh.wikipedia.org/wiki/Markdown)
+* [維基百科範例](markdown1.md)
 ```markdown
 # 一级標題
 
